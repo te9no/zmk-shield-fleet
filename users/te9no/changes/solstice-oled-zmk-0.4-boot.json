@@ -61,7 +61,7 @@
         "lock-text-removal-ci": "https://github.com/te9no/zmk-config-GeaconSolstice/actions/runs/33306076773",
         "lock-text-removal-integration": "https://github.com/te9no/zmk-shield-fleet/blob/main/users/te9no/docs/solstice-pinmux-integration-2026-08-30.md"
       },
-      "branch": "zmk-0.4",
+      "branch": "codex/zmk-0.4-xiao-pinmux",
       "base_branch": "zmk-0.4",
       "pr_head": "25dbb3f3061f3b5f1c8729025fd15e3b281dd34b"
     },
