@@ -16,10 +16,10 @@
   "tracking": {
     "mkb2": {
       "status": "pending",
-      "branch": "codex/mkb-studio-persistence",
+      "branch": null,
       "base_branch": "zmk-0.4",
       "commit": null,
-      "notes": "調査のみ。既存処理を変更していない。報告元のファーム版と再現操作の確認が必要。",
+      "notes": "調査のみ。既存処理を変更していない。報告元のファーム版と再現操作の確認が必要。 2026-12-25確認: 記録していたブランチ codex/mkb-studio-persistence はリモートに存在しないため追跡対象から外した。状態はpendingのまま。",
       "validation": {
         "source-audit": "passed",
         "reproduction": "pending",
